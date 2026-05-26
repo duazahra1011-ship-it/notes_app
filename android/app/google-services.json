@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "108860644885",
+    "project_id": "notes-app-be40c",
+    "storage_bucket": "notes-app-be40c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:108860644885:android:4a7e5d77d916eeac02b81c",
+        "android_client_info": {
+          "package_name": "com.example.notes_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "108860644885-7lfcdj56j9i066rklonki0q382te4slp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-ZVWKAeW8JaIrvvy2fGBnOGbA_SP-_DM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "108860644885-7lfcdj56j9i066rklonki0q382te4slp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
